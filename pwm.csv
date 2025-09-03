@@ -1,0 +1,183 @@
+Source:,D:\4 layer\pro\pwm\pwm.sch,,,,,,,,,,,,,,,,,,,,,
+Date:,10/24/24 22:12:23,,,,,,,,,,,,,,,,,,,,,
+Tool:,Eeschema (5.1.10)-1,,,,,,,,,,,,,,,,,,,,,
+Generator:,D:\KiCad\bin\scripting\plugins/bom_csv_grouped_by_value.py,,,,,,,,,,,,,,,,,,,,,
+Component Count:,105,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+Individual Components:,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+Item,Qty,Reference(s),Value,LibPart,Footprint,Datasheet, mpn,Description,Height,MANUFACTURER,MAXIMUM_PACKAGE_HEIGHT,MPN,Manufacturer_Name,Manufacturer_Part_Number,Mouser Part Number,Mouser Price/Stock,PARTREV,STANDARD,mpn,order no,orderno,price
+,,C1,1uF 6.3V,Device:C,Capacitor_SMD:C_0603_1608Metric,https://content.kemet.com/datasheets/KEM_C1023_X7R_AUTO_SMD.pdf,,,,,,,,,,,,,C0603C105K9RACAUTO,3345974,,8.85
+,,C2,10V 22uF,Device:C,Capacitor_SMD:C_1206_3216Metric,https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71A226KE15%23,,,,,,,,,,,,,GRM31CR71A226KE15L,1797016,,27.2
+,,C3,1uF 16V,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3541623.pdf?_gl=1*29kdeu*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,GRM32ER71J106KA12L,1797018,,1.49
+,,C4,63 10uF,Device:C,Capacitor_SMD:C_1210_3225Metric,149,,,,,,,,,,,,,GRM32ER71J106KA12L,1797018,,
+,,C5,100nF 100v,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3541623.pdf?_gl=1*29kdeu*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,GRM32ER71J106KA12L,1797018,,149
+,,C6,50V 0.047uF,Device:C,Capacitor_SMD:C_0402_1005Metric,http://www.farnell.com/datasheets/2792994.pdf?_gl=1*1jkniar*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,C1005X7R1H473K050BB,2525055,,2.9
+,,C7,100nF 6.3V,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3158741.pdf,,,,,,GRM188R70J104KA01D,,,,,,,,3581366,,2.7
+,,C8,100nF 6.3V,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3158741.pdf?_gl=1*za9hit*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,GRM188R70J104KA01D,3581366,,2.7
+,,C9,50V 22pF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3816851.pdf?_gl=1*15243l4*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E2C0G1H220J080AA,2522224,,2.1
+,,C10,50V 22pF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3816851.pdf?_gl=1*15243l4*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E2C0G1H220J080AA,2522224,,2.1
+,,C11,50V 22pF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3816851.pdf?_gl=1*15243l4*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E2C0G1H220J080AA,2522224,,2.1
+,,C12,100nF 50V,Device:C,Capacitor_SMD:C_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/AVXC/AVXC-S-A0013335498/AVXC-S-A0014059611-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,06035C104JAT2A,1740621,,5.38
+,,C13,100nF 50V,Device:C,Capacitor_SMD:C_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/AVXC/AVXC-S-A0013335498/AVXC-S-A0014059611-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,06035C104JAT2A,1740621,,5.38
+,,C14,100nF 50V,Device:C,Capacitor_SMD:C_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/AVXC/AVXC-S-A0013335498/AVXC-S-A0014059611-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,06035C104JAT2A,1740621,,5.38
+,,C15,100nF 50V,Device:C,Capacitor_SMD:C_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/AVXC/AVXC-S-A0013335498/AVXC-S-A0014059611-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,06035C104JAT2A,1740621,,5.38
+,,C16,330uF,Device:CP,Capacitor_THT:CP_Radial_D10.0mm_P2.50mm,~,,,,,,,,,,,,,,,,
+,,C17,100V 1uF,Device:C,Capacitor_SMD:C_1206_3216Metric,http://www.farnell.com/datasheets/3773965.pdf?_gl=1*1cohtev*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,C3216X7R2A105K160AA,2112837RL,,18.75
+,,C18,0.1uF,Device:C,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,http://www.farnell.com/datasheets/3970794.pdf?_gl=1*1fdkjrf*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E3X7S2A104K080AB,2210925,,7.76
+,,C19,0.0uF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3970794.pdf?_gl=1*elr6qx*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E2X7R2A103K080AA,2210878,,2.9
+,,C20,1000pF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/2802608.pdf?_gl=1*xnjk3y*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E2X7R2A102K080AA,4176505,,0.916
+,,C21,1000uF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/2802608.pdf?_gl=1*xnjk3y*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E2X7R2A102K080AA,4176505,,0.916
+,,C22,0.01uF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3970794.pdf?_gl=1*elr6qx*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E2X7R2A103K080AA,2210878,,2.9
+,,C23,0.1uF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3970794.pdf?_gl=1*1fdkjrf*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E3X7S2A104K080AB,2210925,,7.76
+,,C24,100V 11uF,Device:C,Capacitor_SMD:C_1206_3216Metric,http://www.farnell.com/datasheets/3773965.pdf?_gl=1*1cohtev*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,C3216X7R2A105K160AA,2112837RL,,18.75
+,,C25,1nF 16V,Device:C,Capacitor_SMD:C_0603_1608Metric,https://www.we-online.com/katalog/datasheet/885012206034.pdf,,,,,,,,,,,,,8.85012E+11,2534019,,1.9
+,,C26,1nF 16V,Device:C,Capacitor_SMD:C_0603_1608Metric,https://www.we-online.com/katalog/datasheet/885012206034.pdf,,,,,,,,,,,,,8.85012E+11,2534019,,1.9
+,,C27,1nF 16V,Device:C,Capacitor_SMD:C_0603_1608Metric,https://www.we-online.com/katalog/datasheet/885012206034.pdf,,,,,,,,,,,,,8.85012E+11,2534019,,1.9
+,,C28,1uF 6.3V,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3158741.pdf,,,,,,,,,,,,,GRM188R70J104KA01D,3581366,,2.7
+,,D1,GREEN,Device:LED,Diode_SMD:D_0805_2012Metric,https://www.mouser.in/datasheet/2/239/Lite-On-LTST-C170KGKT-1175299.pdf,,,,,,,,,,,,,LTST-C170KGKT,859-LTST-C170KGKT,,12.3
+,,D2,RED,Device:LED,Diode_SMD:D_0805_2012Metric,https://www.mouser.in/datasheet/2/239/Lite-On-LTST-C170KRKT-1175359.pdf,,,,,,,,,,,,,LTST-C170KRKT,859-LTST-C170KRKT,,11.5
+,,D3,GREEN,Device:LED,Diode_SMD:D_0805_2012Metric,https://www.mouser.in/datasheet/2/239/Lite-On-LTST-C170KGKT-1175299.pdf,,,,,,,,,,,,,LTST-C170KGKT,859-LTST-C170KGKT,,12.3
+,,D4,ORANGE,Device:LED,Diode_SMD:D_0805_2012Metric,https://www.mouser.in/datasheet/2/239/Lite-On-LTST-C170KFKT-1175423.pdf,,,,,,,,,,,,,LTST-C170KFKT,859-LTST-C170KFKT,,10.5
+,,D5,D,Device:D,Diode_SMD:D_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/BOUR/BOUR-S-A0001336003/BOUR-S-A0001336003-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,CD0603-S0180,,,,,,,,,,,,,1456536,,12.53
+,,D6,D_Schottky,Device:D_Schottky,Diode_SMD:D_SOD-323,~,,,,,,,,,,,,,,,,
+,,ee1,L_Core_Ferrite,Device:L_Core_Ferrite,Inductor_SMD:L_2816_7142Metric_Pad3.20x4.45mm_HandSolder,https://4donline.ihs.com/images/VipMasterIC/IC/MIDC/MIDC-S-A0014858212/MIDC-S-A0014858212-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,78438335220,3517022,,175
+,,J1,68001-403HLF,PWM:68001-403HLF,TerminalBlock:TerminalBlock_bornier-3_P5.08mm,https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_bergstik.pdf,,"BergStik<sup>&reg;</sup>, Board to Board connector, Unshrouded vertical header, Through Hole, Single Row, , 3  Positions, 2.54 mm (0.100in) Pitch.",8.58,,,,Amphenol Communications Solutions,68001-403HLF,,,,,,,,
+,,J2,68001-403HLF,PWM:68001-403HLF,TerminalBlock:TerminalBlock_bornier-3_P5.08mm,https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_bergstik.pdf,,"BergStik<sup>&reg;</sup>, Board to Board connector, Unshrouded vertical header, Through Hole, Single Row, , 3  Positions, 2.54 mm (0.100in) Pitch.",8.58,,,,Amphenol Communications Solutions,68001-403HLF,,,,,,,,
+,,J3,SSQ-110-03-G-D-RA-LL,PWM:SSQ-110-03-G-D-RA-LL,pwm:SAMTEC_SSQ-110-03-G-D-RA-LL,https://www.mouser.in/datasheet/2/527/ssq_th-2854703.pdf,,"CONN RECEPTACLE, 2.54MM, R/A DUAL 20WAY",,,,,SAMTEC,SSQ-110-03-G-D-RA-LL,200-SSQ-11003GDRALL,https://www.mouser.co.uk/ProductDetail/Samtec/SSQ-110-03-G-D-RA-LL?qs=lDMevKbHVysTA%2Fb%2FDb5NFQ%3D%3D,,,,,,
+,,J4,SSQ-110-03-G-D-RA-LL,PWM:SSQ-110-03-G-D-RA-LL,pwm:SAMTEC_SSQ-110-03-G-D-RA-LL,https://www.mouser.in/datasheet/2/527/ssq_th-2854703.pdf,,"CONN RECEPTACLE, 2.54MM, R/A DUAL 20WAY",,,,,SAMTEC,SSQ-110-03-G-D-RA-LL,200-SSQ-11003GDRALL,https://www.mouser.co.uk/ProductDetail/Samtec/SSQ-110-03-G-D-RA-LL?qs=lDMevKbHVysTA%2Fb%2FDb5NFQ%3D%3D,,,,,,
+,,J5,Conn_01x02_Male,Connector:Conn_01x02_Male,Connector_PinHeader_2.00mm:PinHeader_1x02_P2.00mm_Vertical,~,,,,,,,,,,,,,,,,
+,,J6,Screw_Terminal_01x03,Connector:Screw_Terminal_01x03,Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical,~,,,,,,,,,,,,,,,,
+,,J7,Screw_Terminal_01x05,Connector:Screw_Terminal_01x05,Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical,~,,,,,,,,,,,,,,,,
+,,J8,68001-403HLF,PWM:68001-403HLF,TerminalBlock:TerminalBlock_bornier-3_P5.08mm,https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_bergstik.pdf,,"BergStik<sup>&reg;</sup>, Board to Board connector, Unshrouded vertical header, Through Hole, Single Row, , 3  Positions, 2.54 mm (0.100in) Pitch.",8.58,,,,Amphenol Communications Solutions,68001-403HLF,,,,,,,,
+,,L2,L_Core_Ferrite,Device:L_Core_Ferrite,Inductor_SMD:L_1008_2520Metric,https://4donline.ihs.com/images/VipMasterIC/IC/MIDC/MIDC-S-A0014858212/MIDC-S-A0014858212-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,78438335220,3517022,,175
+,,L3,1uH,Device:L_Core_Ferrite,Inductor_SMD:L_2816_7142Metric,~,,,,,,,,,,,,,FDSD0630-H-1R0M=P3,2530109,,67.43
+,,NT1,Jumper,Device:Jumper,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,~,,,,,,,,,,,,,,,,
+,,NT2,Jumper,Device:Jumper,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,~,,,,,,,,,,,,,,,,
+,,Q1,Q_NPN_BEC,Device:Q_NPN_BEC,Package_TO_SOT_SMD:TSOT-23,https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIODS15647/DIODS15647-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0 ,,,,,,,,,,,,,FMMT620TA,2061449,,40.05
+,,Q2,BUK9D23-40EX,PWM:BUK9D23-40EX,pwm:BUK9D2340EX,https://componentsearchengine.com/Datasheets/2/BUK9D23-40EX.pdf,,MOSFET BUK9D23-40E/SOT1220 SOT1220,0.65,,,,Nexperia,BUK9D23-40EX,,,,,,,,
+,,R1,22,Device:R,Resistor_SMD:R_2512_6332Metric,http://www.farnell.com/datasheets/2111203.pdf?_gl=1*11e48ui*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CRCW060375K0FKEA,1152121,,8.3
+,,R2,0,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+,,R3,330,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/SUSU/SUSU-S-A0004582566/SUSU-S-A0004582566-1.pdf?hkey=52A5661711E402568146F3353EA87419,,,,,,,,,,,,,RG1608P-331-B-T5,2920437,,9.2
+,,R4,1K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013672216/VISH-S-A0013672216-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,RCA06031K00JNEA,2616586,,1.9
+,,R5,330,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/SUSU/SUSU-S-A0004582566/SUSU-S-A0004582566-1.pdf?hkey=52A5661711E402568146F3353EA87419,,,,,,,,,,,,,RG1608P-331-B-T5,2920437,,9.2
+,,R6,330,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/SUSU/SUSU-S-A0004582566/SUSU-S-A0004582566-1.pdf?hkey=52A5661711E402568146F3353EA87419,,,,,,,,,,,,,RG1608P-331-B-T5,2920437,,9.2
+,,R7,1K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013672216/VISH-S-A0013672216-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,RCA06031K00JNEA,2616586,,1.9
+,,R8,5.1K,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+,,R9,0,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+,,R10,0,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+,,R11,0,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+,,R12,0,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+,,R13,0,Device:R,Resistor_SMD:R_0805_2012Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+,,R14,330,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/3795017.pdf?_gl=1*8zb6pp*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,RC0603FR-07330RL,9238425,,1.06
+,,R15,330,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/3795017.pdf?_gl=1*8zb6pp*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,RC0603FR-07330RL,9238425,,1.06
+,,R16,4.7K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/3795017.pdf?_gl=1*8zb6pp*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,RC0603FR-07330RL,9238425,,1.06
+,,R17,330,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/3795017.pdf?_gl=1*8zb6pp*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,RC0603FR-07330RL,9238425,,1.06
+,,R18,10K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/2310790.pdf?_gl=1*iviczb*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CRCW060310K0JNEA,1469749,,1.73
+,,R19,10K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/2310790.pdf?_gl=1*iviczb*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CRCW060310K0JNEA,1469749,,1.73
+,,R20,R,Device:R,Resistor_SMD:R_1206_3216Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013672216/VISH-S-A0013672216-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,RCA12060000ZSEA,2616593,,3.85
+,,R21,75K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/2111203.pdf?_gl=1*1jgg51h*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CRCW060375K0FKEA,1152121,,8.31
+,,R22,75K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/2111203.pdf?_gl=1*1jgg51h*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CRCW060375K0FKEA,1152121,,8.31
+,,R23,75K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/2111203.pdf?_gl=1*1jgg51h*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CRCW060375K0FKEA,1152121,,8.31
+,,R24,75K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/2111203.pdf?_gl=1*1jgg51h*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CRCW060375K0FKEA,1152121,,8.31
+,,R25,6.04K,Device:R,Resistor_SMD:R_0603_1608Metric,https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_12-3003070.pdf,,,,,,,,,,,,,RT0603DRE076K04L,603-RT0603DRE076K04L,,2.75
+,,R26,6.04K,Device:R,Resistor_SMD:R_0603_1608Metric,https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_12-3003070.pdf,,,,,,,,,,,,,RT0603DRE076K04L,603-RT0603DRE076K04L,,2.75
+,,R27,6.04K,Device:R,Resistor_SMD:R_0603_1608Metric,https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_12-3003070.pdf,,,,,,,,,,,,,RT0603DRE076K04L,603-RT0603DRE076K04L,,2.75
+,,R28,6.04K,Device:R,Resistor_SMD:R_0603_1608Metric,https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_12-3003070.pdf,,,,,,,,,,,,,RT0603DRE076K04L,603-RT0603DRE076K04L,,2.75
+,,R29,10K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/2609085.pdf?_gl=1*ow9g7s*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,TNPW060310K0BEEA,2616767,,28
+,,R30,10K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/2609085.pdf?_gl=1*ow9g7s*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,TNPW060310K0BEEA,2616767,,28
+,,R31,10K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/2609085.pdf?_gl=1*ow9g7s*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,TNPW060310K0BEEA,2616767,,28
+,,R32,100K,Device:R,Resistor_SMD:R_0603_1608Metric,~http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf,,,,,,,,,,,,,ERA-3AEB104V,1577632,,6.6
+,,R33,100K,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf,,,,,,,,,,,,,ERA-3AEB104V,1577632,,6.6
+,,R34,100K,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf,,,,,,,,,,,,,ERA-3AEB104V,1577632,,6.6
+,,R35,R,Device:R,Resistor_SMD:R_1206_3216Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013857000/VISH-S-A0013857000-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,MCT0603MD4702DP500,1713673RL,,29.1
+,,R37,47K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013857000/VISH-S-A0013857000-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,MCT0603MD4702DP500,1713673RL,,29.1
+,,R38,47K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013857000/VISH-S-A0013857000-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,MCT0603MD4702DP500,1713673RL,,29.1
+,,R39,47K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013857000/VISH-S-A0013857000-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,MCT0603MD4702DP500,1713673RL,,29.1
+,,R40,47K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013857000/VISH-S-A0013857000-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,MCT0603MD4702DP500,1713673RL,,29.1
+,,R41,100K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013857000/VISH-S-A0013857000-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,MCT0603MD4702DP500,1713673RL,,29.1
+,,R42,47K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013857000/VISH-S-A0013857000-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,MCT0603MD4702DP500,1713673RL,,29.1
+,,R43,47K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013857000/VISH-S-A0013857000-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,MCT0603MD4702DP500,1713673RL,,29.1
+,,R44,47K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013857000/VISH-S-A0013857000-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,MCT0603MD4702DP500,1713673RL,,29.1
+,,R45,47K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013857000/VISH-S-A0013857000-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,MCT0603MD4702DP500,1713673RL,,29.1
+,,R46,100K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013857000/VISH-S-A0013857000-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,MCT0603MD4702DP500,1713673RL,,29.1
+,,R47,10K,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,,2692572,0.34
+,,R48,0,Device:R,Resistor_SMD:R_0805_2012Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,,2692572,0.34
+,,R49,0,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+,,R50,0,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+,,R51,0,Device:R,Resistor_SMD:R_0805_2012Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ3GEY0R00V,2692572,,0.34
+,,R52,0,Device:R,Resistor_SMD:R_0805_2012Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+,,R53,0,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+,,R54,.,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+,,U1,DRV8316RRGFR,PWM:DRV8316RRGFR,pwm:QFN50P500X700X100-41N-D,https://www.ti.com/lit/ds/symlink/drv8316.pdf?HQS=dis-mous-null-mousermode-dsf-pf-null-wwe&ts=1691652118904&ref_url=https%253A%252F%252Fwww.mouser.de%252F,,Motor Drives 40-V max 8-A peak 3-phase motor driver with integrated current sensing,1,,,,Texas Instruments,DRV8316RRGFR,595-DRV8316RRGFR,https://www.mouser.co.uk/ProductDetail/Texas-Instruments/DRV8316RRGFR?qs=t7xnP681wgVBNVXU7XwWiw%3D%3D,,,,,,
+,,U2,REF3130AQDBZRQ1,PWM:REF3130AQDBZRQ1,pwm:SOT95P237X112-3N,https://www.ti.com/lit/gpn/REF31-Q1,,"Automotive, 20-ppm/C (max), 100-A, 3-pin SOT-23 series voltage reference",1.12,,,,Texas Instruments,REF3130AQDBZRQ1,595-REF3130AQDBZRQ1,https://www.mouser.co.uk/ProductDetail/Texas-Instruments/REF3130AQDBZRQ1?qs=5aG0NVq1C4x8DbRS3eAKQA%3D%3D,,,,,,
+,,U3,TPD4S009DCKR,PWM:TPD4S009DCKR,pwm:SOT65P210X110-6N,http://www.ti.com/lit/gpn/tpd4s009,,4-Channel ESD Solution for High-Speed Differential Interface,1.1,,,,Texas Instruments,TPD4S009DCKR,595-TPD4S009DCKR,https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPD4S009DCKR/?qs=XGzIaZb%2FFYL5HH%2Fzpmeo6g%3D%3D,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+Collated Components:,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+Item,Qty,Reference(s),Value,LibPart,Footprint,Datasheet, mpn,Description,Height,MANUFACTURER,MAXIMUM_PACKAGE_HEIGHT,MPN,Manufacturer_Name,Manufacturer_Part_Number,Mouser Part Number,Mouser Price/Stock,PARTREV,STANDARD,mpn,order no,orderno,price
+1,2,"C1, C28",1uF 6.3V,Device:C,Capacitor_SMD:C_0603_1608Metric,https://content.kemet.com/datasheets/KEM_C1023_X7R_AUTO_SMD.pdf,,,,,,,,,,,,,C0603C105K9RACAUTO,3345974,,8.85
+2,1,C2,10V 22uF,Device:C,Capacitor_SMD:C_1206_3216Metric,https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71A226KE15%23,,,,,,,,,,,,,GRM31CR71A226KE15L,1797016,,27.2
+3,1,C3,1uF 16V,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3541623.pdf?_gl=1*29kdeu*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,GRM32ER71J106KA12L,1797018,,1.49
+4,1,C4,63 10uF,Device:C,Capacitor_SMD:C_1210_3225Metric,149,,,,,,,,,,,,,GRM32ER71J106KA12L,1797018,,
+5,1,C5,100nF 100v,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3541623.pdf?_gl=1*29kdeu*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,GRM32ER71J106KA12L,1797018,,149
+6,1,C6,50V 0.047uF,Device:C,Capacitor_SMD:C_0402_1005Metric,http://www.farnell.com/datasheets/2792994.pdf?_gl=1*1jkniar*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,C1005X7R1H473K050BB,2525055,,2.9
+7,2,"C7, C8",100nF 6.3V,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3158741.pdf,,,,,,GRM188R70J104KA01D,,,,,,,GRM188R70J104KA01D,3581366,,2.7
+8,3,"C9, C10, C11",50V 22pF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3816851.pdf?_gl=1*15243l4*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E2C0G1H220J080AA,2522224,,2.1
+9,4,"C12, C13, C14, C15",100nF 50V,Device:C,Capacitor_SMD:C_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/AVXC/AVXC-S-A0013335498/AVXC-S-A0014059611-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,06035C104JAT2A,1740621,,5.38
+10,1,C16,330uF,Device:CP,Capacitor_THT:CP_Radial_D10.0mm_P2.50mm,~,,,,,,,,,,,,,,,,
+11,1,C17,100V 1uF,Device:C,Capacitor_SMD:C_1206_3216Metric,http://www.farnell.com/datasheets/3773965.pdf?_gl=1*1cohtev*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,C3216X7R2A105K160AA,2112837RL,,18.75
+12,1,C18,0.1uF,Device:C,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,http://www.farnell.com/datasheets/3970794.pdf?_gl=1*1fdkjrf*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E3X7S2A104K080AB,2210925,,7.76
+13,1,C19,0.0uF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3970794.pdf?_gl=1*elr6qx*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E2X7R2A103K080AA,2210878,,2.9
+14,1,C20,1000pF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/2802608.pdf?_gl=1*xnjk3y*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E2X7R2A102K080AA,4176505,,0.916
+15,1,C21,1000uF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/2802608.pdf?_gl=1*xnjk3y*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E2X7R2A102K080AA,4176505,,0.916
+16,1,C22,0.01uF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3970794.pdf?_gl=1*elr6qx*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E2X7R2A103K080AA,2210878,,2.9
+17,1,C23,0.1uF,Device:C,Capacitor_SMD:C_0603_1608Metric,http://www.farnell.com/datasheets/3970794.pdf?_gl=1*1fdkjrf*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CGA3E3X7S2A104K080AB,2210925,,7.76
+18,1,C24,100V 11uF,Device:C,Capacitor_SMD:C_1206_3216Metric,http://www.farnell.com/datasheets/3773965.pdf?_gl=1*1cohtev*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,C3216X7R2A105K160AA,2112837RL,,18.75
+19,3,"C25, C26, C27",1nF 16V,Device:C,Capacitor_SMD:C_0603_1608Metric,https://www.we-online.com/katalog/datasheet/885012206034.pdf,,,,,,,,,,,,,8.85012E+11,2534019,,1.9
+20,2,"D1, D3",GREEN,Device:LED,Diode_SMD:D_0805_2012Metric,https://www.mouser.in/datasheet/2/239/Lite-On-LTST-C170KGKT-1175299.pdf,,,,,,,,,,,,,LTST-C170KGKT,859-LTST-C170KGKT,,12.3
+21,1,D2,RED,Device:LED,Diode_SMD:D_0805_2012Metric,https://www.mouser.in/datasheet/2/239/Lite-On-LTST-C170KRKT-1175359.pdf,,,,,,,,,,,,,LTST-C170KRKT,859-LTST-C170KRKT,,11.5
+22,1,D4,ORANGE,Device:LED,Diode_SMD:D_0805_2012Metric,https://www.mouser.in/datasheet/2/239/Lite-On-LTST-C170KFKT-1175423.pdf,,,,,,,,,,,,,LTST-C170KFKT,859-LTST-C170KFKT,,10.5
+23,1,D5,D,Device:D,Diode_SMD:D_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/BOUR/BOUR-S-A0001336003/BOUR-S-A0001336003-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,CD0603-S0180,,,,,,,,,,,,,1456536,,12.53
+24,1,D6,D_Schottky,Device:D_Schottky,Diode_SMD:D_SOD-323,~,,,,,,,,,,,,,,,,
+25,1,ee1,L_Core_Ferrite,Device:L_Core_Ferrite,Inductor_SMD:L_2816_7142Metric_Pad3.20x4.45mm_HandSolder,https://4donline.ihs.com/images/VipMasterIC/IC/MIDC/MIDC-S-A0014858212/MIDC-S-A0014858212-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,78438335220,3517022,,175
+26,3,"J1, J2, J8",68001-403HLF,PWM:68001-403HLF,TerminalBlock:TerminalBlock_bornier-3_P5.08mm,https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_bergstik.pdf,,"BergStik<sup>&reg;</sup>, Board to Board connector, Unshrouded vertical header, Through Hole, Single Row, , 3  Positions, 2.54 mm (0.100in) Pitch.",8.58,,,,Amphenol Communications Solutions,68001-403HLF,,,,,,,,
+27,2,"J3, J4",SSQ-110-03-G-D-RA-LL,PWM:SSQ-110-03-G-D-RA-LL,pwm:SAMTEC_SSQ-110-03-G-D-RA-LL,https://www.mouser.in/datasheet/2/527/ssq_th-2854703.pdf,,"CONN RECEPTACLE, 2.54MM, R/A DUAL 20WAY",,,,,SAMTEC,SSQ-110-03-G-D-RA-LL,200-SSQ-11003GDRALL,https://www.mouser.co.uk/ProductDetail/Samtec/SSQ-110-03-G-D-RA-LL?qs=lDMevKbHVysTA%2Fb%2FDb5NFQ%3D%3D,,,,,,
+28,1,J5,Conn_01x02_Male,Connector:Conn_01x02_Male,Connector_PinHeader_2.00mm:PinHeader_1x02_P2.00mm_Vertical,~,,,,,,,,,,,,,,,,
+29,1,J6,Screw_Terminal_01x03,Connector:Screw_Terminal_01x03,Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical,~,,,,,,,,,,,,,,,,
+30,1,J7,Screw_Terminal_01x05,Connector:Screw_Terminal_01x05,Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical,~,,,,,,,,,,,,,,,,
+31,1,L2,L_Core_Ferrite,Device:L_Core_Ferrite,Inductor_SMD:L_1008_2520Metric,https://4donline.ihs.com/images/VipMasterIC/IC/MIDC/MIDC-S-A0014858212/MIDC-S-A0014858212-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,78438335220,3517022,,175
+32,1,L3,1uH,Device:L_Core_Ferrite,Inductor_SMD:L_2816_7142Metric,~,,,,,,,,,,,,,FDSD0630-H-1R0M=P3,2530109,,67.43
+33,2,"NT1, NT2",Jumper,Device:Jumper,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,~,,,,,,,,,,,,,,,,
+34,1,Q1,Q_NPN_BEC,Device:Q_NPN_BEC,Package_TO_SOT_SMD:TSOT-23,https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIODS15647/DIODS15647-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0 ,,,,,,,,,,,,,FMMT620TA,2061449,,40.05
+35,1,Q2,BUK9D23-40EX,PWM:BUK9D23-40EX,pwm:BUK9D2340EX,https://componentsearchengine.com/Datasheets/2/BUK9D23-40EX.pdf,,MOSFET BUK9D23-40E/SOT1220 SOT1220,0.65,,,,Nexperia,BUK9D23-40EX,,,,,,,,
+36,1,R1,22,Device:R,Resistor_SMD:R_2512_6332Metric,http://www.farnell.com/datasheets/2111203.pdf?_gl=1*11e48ui*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CRCW060375K0FKEA,1152121,,8.3
+37,8,"R2, R9, R10, R11, R12, R49, R50, R53",0,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+38,6,"R3, R5, R6, R14, R15, R17",330,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/SUSU/SUSU-S-A0004582566/SUSU-S-A0004582566-1.pdf?hkey=52A5661711E402568146F3353EA87419,,,,,,,,,,,,,RG1608P-331-B-T5,2920437,,9.2
+39,2,"R4, R7",1K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013672216/VISH-S-A0013672216-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,RCA06031K00JNEA,2616586,,1.9
+40,1,R8,5.1K,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+41,4,"R13, R48, R51, R52",0,Device:R,Resistor_SMD:R_0805_2012Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,2692572,0.34
+42,1,R16,4.7K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/3795017.pdf?_gl=1*8zb6pp*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,RC0603FR-07330RL,9238425,,1.06
+43,6,"R18, R19, R29, R30, R31, R47",10K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/2310790.pdf?_gl=1*iviczb*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CRCW060310K0JNEA,1469749,2692572,1.73
+44,2,"R20, R35",R,Device:R,Resistor_SMD:R_1206_3216Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013672216/VISH-S-A0013672216-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,RCA12060000ZSEA,2616593,,3.85
+45,4,"R21, R22, R23, R24",75K,Device:R,Resistor_SMD:R_0603_1608Metric,http://www.farnell.com/datasheets/2111203.pdf?_gl=1*1jgg51h*_gcl_au*NDI5NTk4OTY0LjE3MjIzMzQ5NzY.,,,,,,,,,,,,,CRCW060375K0FKEA,1152121,,8.31
+46,4,"R25, R26, R27, R28",6.04K,Device:R,Resistor_SMD:R_0603_1608Metric,https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_12-3003070.pdf,,,,,,,,,,,,,RT0603DRE076K04L,603-RT0603DRE076K04L,,2.75
+47,5,"R32, R33, R34, R41, R46",100K,Device:R,Resistor_SMD:R_0603_1608Metric,~http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf,,,,,,,,,,,,,ERA-3AEB104V,1577632,,6.6
+48,8,"R37, R38, R39, R40, R42, R43, R44, R45",47K,Device:R,Resistor_SMD:R_0603_1608Metric,https://4donline.ihs.com/images/VipMasterIC/IC/VISH/VISH-S-A0013857000/VISH-S-A0013857000-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,,,,,,,,,,,,,MCT0603MD4702DP500,1713673RL,,29.1
+49,1,R54,.,Device:R,Resistor_SMD:R_0603_1608Metric,http://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,,,,,,,,,,,,,ERJ-3GEY0R00V,2692572,,0.34
+50,1,U1,DRV8316RRGFR,PWM:DRV8316RRGFR,pwm:QFN50P500X700X100-41N-D,https://www.ti.com/lit/ds/symlink/drv8316.pdf?HQS=dis-mous-null-mousermode-dsf-pf-null-wwe&ts=1691652118904&ref_url=https%253A%252F%252Fwww.mouser.de%252F,,Motor Drives 40-V max 8-A peak 3-phase motor driver with integrated current sensing,1,,,,Texas Instruments,DRV8316RRGFR,595-DRV8316RRGFR,https://www.mouser.co.uk/ProductDetail/Texas-Instruments/DRV8316RRGFR?qs=t7xnP681wgVBNVXU7XwWiw%3D%3D,,,,,,
+51,1,U2,REF3130AQDBZRQ1,PWM:REF3130AQDBZRQ1,pwm:SOT95P237X112-3N,https://www.ti.com/lit/gpn/REF31-Q1,,"Automotive, 20-ppm/C (max), 100-A, 3-pin SOT-23 series voltage reference",1.12,,,,Texas Instruments,REF3130AQDBZRQ1,595-REF3130AQDBZRQ1,https://www.mouser.co.uk/ProductDetail/Texas-Instruments/REF3130AQDBZRQ1?qs=5aG0NVq1C4x8DbRS3eAKQA%3D%3D,,,,,,
+52,1,U3,TPD4S009DCKR,PWM:TPD4S009DCKR,pwm:SOT65P210X110-6N,http://www.ti.com/lit/gpn/tpd4s009,,4-Channel ESD Solution for High-Speed Differential Interface,1.1,,,,Texas Instruments,TPD4S009DCKR,595-TPD4S009DCKR,https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPD4S009DCKR/?qs=XGzIaZb%2FFYL5HH%2Fzpmeo6g%3D%3D,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,2173.454
+,,,,,,,,,,,,,,,,,,,,,,310
+,,,,,,,,,,,,,,,,,,,,,,26
+,,,,,,,,,,,,,,,,,,,,,,312
+,,,,,,,,,,,,,,,,,,,,,,356
+,,,,,,,,,,,,,,,,,,,,,,356
+,,,,,,,,,,,,,,,,,,,,,,36
+,,,,,,,,,,,,,,,,,,,,,,38
+,,,,,,,,,,,,,,,,,,,,,,38
+,,,,,,,,,,,,,,,,,,,,,total,3645.454
