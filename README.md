@@ -14,16 +14,6 @@ This is **not an original hardware design** but a learning exercise based on the
 - Practice component placement and routing
 - Gain experience with PCB design tools and manufacturing outputs
 
-## Features
-
-- 4-layer PCB layout
-- Three-phase BLDC motor driver based on DRV8316R
-- Power and ground plane implementation
-- Decoupling capacitor placement
-- Thermal via implementation
-- Design Rule Check (DRC) compliant
-- Gerber files generated for fabrication
-
 ## Design Flow
 
 1. Studied the official DRV8316R EVM documentation.
